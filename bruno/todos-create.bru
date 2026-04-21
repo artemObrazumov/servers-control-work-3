@@ -1,0 +1,18 @@
+meta {
+  name: Todos create
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/todos
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "Сделать контрольную",
+    "description": "Выполнить задание номер 3"
+  }
+}

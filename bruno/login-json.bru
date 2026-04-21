@@ -1,0 +1,18 @@
+meta {
+  name: Login JSON
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/login
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "username": "artem",
+    "password": "qwerty123"
+  }
+}

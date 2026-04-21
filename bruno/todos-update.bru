@@ -1,0 +1,19 @@
+meta {
+  name: Todos update
+  type: http
+  seq: 8
+}
+
+put {
+  url: {{baseUrl}}/todos/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "Сделать контрольную",
+    "description": "Обновлённое описание",
+    "completed": true
+  }
+}

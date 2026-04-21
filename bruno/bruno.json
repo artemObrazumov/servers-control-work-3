@@ -1,0 +1,6 @@
+{
+  "version": "1",
+  "name": "servers-control-work-3",
+  "type": "collection",
+  "ignore": ["node_modules", ".git"]
+}

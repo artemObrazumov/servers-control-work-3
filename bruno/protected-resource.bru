@@ -1,0 +1,15 @@
+meta {
+  name: Protected resource
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/protected_resource
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

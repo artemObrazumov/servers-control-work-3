@@ -1,0 +1,16 @@
+meta {
+  name: Login Basic
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/login
+  body: none
+  auth: basic
+}
+
+auth:basic {
+  username: artem
+  password: qwerty123
+}
